@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo — O Campo Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">AgroFuturo</div>
+        <nav class="nav-menu">
+            <a href="#simulador">Simulador</a>
+            <a href="#mapa">Mapa</a>
+            <a href="#game">Mini Game</a>
+            <a href="#calculadora">Calculadora</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-bg-particles"></div> <div class="hero-content">
+            <h1 class="hero-title">O Futuro do Campo é Sustentável</h1>
+            <p class="hero-subtitle">Tecnologia e preservação moldando a nova era da agricultura.</p>
+            <button class="btn-cta">Explore o Futuro</button>
+        </div>
+
+        <div class="counters-container">
+            <div class="counter-box">
+                <span class="counter-number" id="count-agua" data-target="50000">0</span>
+                <span class="counter-label">Liters de Água Economizados</span>
+            </div>
+            <div class="counter-box">
+                <span class="counter-number" id="count-arvores" data-target="1200">0</span>
+                <span class="counter-label">Árvores Plantadas</span>
+            </div>
+            <div class="counter-box">
+                <span class="counter-number" id="count-energia" data-target="850">0</span>
+                <span class="counter-label">kWh Energia Limpa</span>
+            </div>
+        </div>
+
+        <div class="visual-elements">
+            <div class="visual-item drone" id="drone-visual">🛸 Drone Tech</div>
+            <div class="visual-item painel" id="painel-visual">☀️ Painel Solar</div>
+        </div>
+    </section>
+
+    <section id="simulador" class="placeholder-section"><h2>Simulador</h2></section>
+    <section id="mapa" class="placeholder-section"><h2>Mapa Interativo</h2></section>
+    <section id="game" class="placeholder-section"><h2>Mini Game</h2></section>
+    <section id="calculadora" class="placeholder-section"><h2>Calculadora Verde</h2></section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

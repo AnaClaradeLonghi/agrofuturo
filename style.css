@@ -1,0 +1,144 @@
+/* Configurações Gerais e Cores */
+:root {
+    --verde: #2ecc71;
+    --azul: #3498db;
+    --amarelo: #f1c40f;
+    --branco: #ffffff;
+    --dark: #1a252f;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--branco);
+    overflow-x: hidden;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(26, 37, 47, 0.8);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--verde);
+}
+
+.nav-menu a {
+    color: var(--branco);
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover { color: var(--azul); }
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: linear-gradient(135deg, #111d28 0%, #1a3c40 50%, #2c3e50 100%);
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: var(--branco);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    color: #bdc3c7;
+}
+
+/* Botão com Efeito de Brilho */
+.btn-cta {
+    padding: 15px 35px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--dark);
+    background-color: var(--verde);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.btn-cta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(46, 204, 113, 0.6);
+}
+
+/* Contadores */
+.counters-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.counter-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px 40px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.counter-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--amarelo);
+}
+
+.counter-label { color: #ecf0f1; font-size: 0.9rem;}
+
+/* Elementos Visuais e Pseudo-partículas */
+.visual-elements { margin-top: 40px; display: flex; gap: 30px; }
+.visual-item {
+    padding: 15px 25px;
+    background: rgba(52, 152, 219, 0.2);
+    border: 1px solid var(--azul);
+    border-radius: 10px;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .hero-title { font-size: 2rem; }
+    .counters-container { flex-direction: column; gap: 20px; }
+}
+
+/* Placeholders */
+.placeholder-section {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background: #16a085;
+}
